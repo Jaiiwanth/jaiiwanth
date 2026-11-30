@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="Neon cyberpunk divider">
+  <defs>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050510" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#FF00AA"/>
+      <stop offset="50%" stop-color="#00F5FF"/>
+      <stop offset="82%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#050510" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF00AA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11" width="900" height="2" fill="url(#neonLine)" opacity="0.85"/>
+  <rect x="-180" y="10" width="180" height="4" rx="2" fill="url(#pulseBeam)">
+    <animate attributeName="x" from="-180" to="900" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <polygon points="450,4 458,12 450,20 442,12" fill="#050510" stroke="#00F5FF" stroke-width="1.5"/>
+  <circle cx="450" cy="12" r="2.5" fill="#FF00AA">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

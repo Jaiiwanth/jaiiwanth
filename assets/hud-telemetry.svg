@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="Cyberpunk profile status bar">
+  <defs>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF00AA"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="52" rx="8" fill="#050510" stroke="url(#barGrad)" stroke-width="1.6"/>
+  <circle cx="28" cy="27" r="5.5" fill="#00F5FF">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="48" y="33" fill="#00F5FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.4">SYS.ONLINE</text>
+  <text x="176" y="33" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">|</text>
+  <text x="200" y="33" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="600" letter-spacing="1.0">ECE  •  ROBOTICS  •  EMBEDDED AI  •  IOT  •  ML</text>
+  <text x="706" y="33" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">|</text>
+  <text x="730" y="33" fill="#FF00AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15.5" font-weight="700" letter-spacing="1.2">CHENNAI NODE</text>
+</svg>

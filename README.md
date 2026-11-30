@@ -12,7 +12,7 @@
 
 <img src="assets/neon-divider.svg" alt="Neon cyberpunk divider" width="100%" />
 
-### 🌆 PROFILE
+### ◈ 🌆 ＰＲＯＦＩＬＥ
 
 <div align="center">
 
@@ -41,7 +41,7 @@
 
 <img src="assets/neon-divider.svg" alt="Neon cyberpunk divider" width="100%" />
 
-### ⚡ ABOUT ME
+### ◈ ⚡ ＡＢＯＵＴ ＭＥ
 
 I am an **Electronics and Communication Engineering (ECE)** student at **Sri Sai Ram Institute of Technology** interested in connecting electronics hardware with practical software projects.
 
@@ -51,7 +51,7 @@ My work and learning focus on **Embedded Systems**, **Robotics**, **IoT**, **Mac
 
 <img src="assets/neon-divider.svg" alt="Neon cyberpunk divider" width="100%" />
 
-### ⚙️ TECH ARSENAL
+### ◈ ⚙️ ＴＥＣＨ ＡＲＳＥＮＡＬ
 
 Organized across hardware and software layers, clearly distinguishing technologies **applied in projects** from areas where I am **building foundations and actively learning**.
 
@@ -115,9 +115,9 @@ Organized across hardware and software layers, clearly distinguishing technologi
 
 <img src="assets/neon-divider.svg" alt="Neon cyberpunk divider" width="100%" />
 
-### 🚀 FEATURED PROJECTS
+### ◈ 🚀 ＦＥＡＴＵＲＥＤ ＰＲＯＪＥＣＴＳ
 
-#### 01 // CROP SMART
+#### ◈ // ＣＲＯＰ ＳＭＡＲＴ
 
 <img src="assets/crop-smart.png" alt="CROP SMART — Holographic ESP32 smart agriculture monitoring and on-device Decision Tree ML illustration" width="100%" />
 
@@ -134,7 +134,7 @@ Organized across hardware and software layers, clearly distinguishing technologi
 
 <br/>
 
-#### 02 // UZHAVAN
+#### ◈ // ＵＺＨＡＶＡＮ
 
 <img src="assets/uzhavan.png" alt="UZHAVAN — Holographic agricultural supply-chain tracking and SHA-256 crop passport illustration" width="100%" />
 
@@ -154,7 +154,7 @@ Organized across hardware and software layers, clearly distinguishing technologi
 
 <img src="assets/neon-divider.svg" alt="Neon cyberpunk divider" width="100%" />
 
-### 📡 CURRENTLY EXPLORING
+### ◈ 📡 ＣＵＲＲＥＮＴＬＹ ＥＸＰＬＯＲＩＮＧ
 
 Areas I am currently studying, practicing, and building projects around:
 
@@ -172,7 +172,7 @@ Areas I am currently studying, practicing, and building projects around:
 
 <img src="assets/neon-divider.svg" alt="Neon cyberpunk divider" width="100%" />
 
-### 🎓 EDUCATION
+### ◈ 🎓 ＥＤＵＣＡＴＩＯＮ
 
 | Field | Details |
 | :--- | :--- |
@@ -184,7 +184,7 @@ Areas I am currently studying, practicing, and building projects around:
 
 <img src="assets/neon-divider.svg" alt="Neon cyberpunk divider" width="100%" />
 
-### 🌐 LINKEDIN &amp; CONTACT
+### ◈ 🌐 ＬＩＮＫＥＤＩＮ &ＡＭＰ; ＣＯＮＴＡＣＴ
 
 <table>
   <tr>
